@@ -9,7 +9,34 @@ README.md — जनहितार्थ सार्वजनिक निव�
 ## जनहितार्थ सार्वजनिक निवेदन
 
 ### सूर्यमहायोगीजी — अमर सिंह परिहार
+### SURYA SIDDH YOGI
+**Amar Singh Parihar**
 
+B.Tech. (1986), H.B.T.I., Kanpur  
+P.D.I.S., Regional Labour Institute, Kanpur
+
+**Former Government of India / Public Sector Positions**
+
+- Former Director, DGFASLI, Ministry of Labour, Government of India.
+- Former Chief (Industrial Safety), Nuclear Power Corporation of India Limited.
+- Former Chief Safety Officer, GAIL.
+- Former Deputy Manager (Safety), Indian Rare Earths Limited.
+
+**Spiritual Journey and Surya Gita**
+
+Since 7 November 1999, Surya Mahayogiji has presented his spiritual experiences and practical understanding of Gita Param Tattva Gyan.
+
+He recounts receiving Satwik Trinetra as divine grace at Pindari Glacier, Himalayan Valley, on Sunday, Diwali, 7 November 1999, following 180 days of spiritual discipline and approximately 40 lakh repetitions of Ram Naam.
+
+He describes his subsequent spiritual experience in relation to Hanumanji's Surya Gyan Parampara and the practical application of Bhagavad Gita.
+
+His assessment is that this work may represent only 1/100th of Gita Param Tattva Gyan.
+
+**Founder — Surya Gita & Kanya Gurukul**
+
+</div>
+
+<hr>
 **गीता के परम तत्त्वज्ञान का व्यावहारिक प्रयोग**
 </div>
 सभी सरकारी संस्थाओं (GO), गैर-सरकारी संस्थाओं (NGO),
