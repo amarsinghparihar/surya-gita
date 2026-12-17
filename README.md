@@ -9,7 +9,7 @@ README.md — जनहितार्थ सार्वजनिक निव�
 ## जनहितार्थ सार्वजनिक निवेदन
 
 ### सूर्यमहायोगीजी — अमर सिंह परिहार
-### SURYA SIDDH MAHAYOGIJI
+### SURYA TRATAK SIDDH MAHAYOGIJI
 **Amar Singh Parihar**
 
 B.Tech. (1986), H.B.T.I., Kanpur  
