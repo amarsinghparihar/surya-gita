@@ -44,10 +44,418 @@ His assessment is that this work may represent only 1/100th of Gita Param Tattva
 धार्मिक एवं सामाजिक संगठनों तथा जिज्ञासु नागरिकों से
 सादर निवेदन है कि सूर्य गीता की उपलब्ध सामग्री का
 जनहितार्थ स्वयं अध्ययन करें।
+<div align="center">
+
+# ☀️ सूर्य गीता 🚩
+
+☀️ सात्त्विक त्रिनेत्र — सूर्य गीता
+
+सूर्यमहायोगीजी — अमर सिंह परिहार द्वारा प्रस्तुत सात्त्विक त्रिनेत्र एवं भगवद्गीता के व्यावहारिक आध्यात्मिक प्रयोग से संबंधित उपलब्ध समाचार-कतरनों एवं दस्तावेजों का जनसामान्य के अध्ययनार्थ संकलन।
+
+एक खुला आध्यात्मिक आमंत्रण
+
+हनुमानजी के पश्चात किसी भी धर्म, सम्प्रदाय अथवा पंथ में यदि किसी ने भगवद्गीता के परम तत्त्वज्ञान का ऐसा व्यावहारिक प्रयोग किया हो, जो हनुमानजी की आध्यात्मिक परम्परा तथा संबंधित मूल आध्यात्मिक ग्रंथों के वर्णन से मिलता-जुलता हो, तो कृपया उसके प्रमाण सहित तत्काल सूर्यमहायोगीजी को सूचित करें।
+
+गीता के परम तत्त्वज्ञान को समझने अथवा परोपकारार्थ मार्गदर्शन हेतु सूर्यमहायोगीजी से संपर्क करें।
+
+उपलब्ध दस्तावेजों का स्वयं अध्ययन करें और विवेकपूर्वक निर्णय लें।
+
+ध्येय :
+
+परहित सरिस धर्म नहिं भाई।
+
+## सूर्यमहायोगीजी — अमर सिंह परिहार
+
+B.Tech. (1986), H.B.T.I., Kanpur  
+P.D.I.S., (1993), Regional Labour Institute, Kanpur
+
+**Former Government of India / Public Sector Positions**
+
+- Former Director, DGFASLI, Ministry of Labour, Government of India.
+- Former Chief (Industrial Safety), Nuclear Power Corporation of India Limited.
+- Former Chief Safety Officer, GAIL.
+- Former Deputy Manager (Safety), Indian Rare Earths Limited.
+
+**Spiritual Journey and Surya Gita**
+
+Since 7 November 1999, Surya Mahayogiji has presented his spiritual experiences and practical understanding of Gita Param Tattwa Gyan.
+
+He recounts receiving Satwik Trinetra as divine grace at Pindari Glacier, Himalayan Valley, on Sunday, Diwali, 7 November 1999, following 180 days of spiritual discipline and approximately 40 lakh repetitions of 'Ram' Mabtra.
+
+He describes his subsequent spiritual experience in relation to Hanumanji's Surya Gyan Parampara and the practical application of Bhagavad Gita.
+
+His assessment is that this work may represent only 1% of Gita Param Tattva Gyan.
+
+**Founder — Surya Gita & Kanya Gurukul**
+
+</div>
+
+<hr>
+
+सूर्य गीता — प्रमाण, अनुभव एवं जनकल्याण
+
+GitHub पर उपलब्ध 0000401.jpg से 0000453.jpg तक की सामग्री जनसामान्य के अध्ययनार्थ प्रस्तुत है।
+
+इनमें समाचार-कतरनों के साथ अन्य ऐतिहासिक दस्तावेज भी हैं। उदाहरणार्थ, 24.01.2006 का इलाहाबाद हाईकोर्ट बार एसोसिएशन का सूचना-पत्र, जिसमें 03.02.2006 को वसंत पंचमी के अवसर पर सूर्यमहायोगीजी के कार्यक्रम की सूचना है।
+
+सूर्यमहायोगीजी का निवेदन है कि राम-नाम से प्राप्त सात्त्विक त्रिनेत्र एवं गीता के परम तत्त्वज्ञान का व्यावहारिक उपयोग जनहित और परोपकार में हो सकता है।
+
+जिज्ञासुजन उपलब्ध प्रमाणों का स्वयं अध्ययन करें। इस ज्ञान और अनुभव से संबंधित जानकारी अथवा परोपकारार्थ मार्गदर्शन हेतु सूर्यमहायोगीजी से संपर्क कर सकते हैं।
+
+यदि हनुमानजी के पश्चात ऐसा कोई तुलनीय गीता-प्रयोग किसी ने किया हो, तो उसके प्रमाण भी सादर आमंत्रित हैं।
+
+हमारा ध्येय:
+
+परहित सरिस धर्म नहिं भाई।
+
+पाठक स्वयं अध्ययन करें, विवेक से निर्णय लें और लोककल्याण में सहभागी बनें।
+
+- **Website (Surya Gita):** https://amarsinghparihar.github.io/surya-gita/
+- **Website (Surya Mahayogiji):** https://suryamahayogiji-1008.github.io/tinetra/
+
+- **WhatsApp:** +91 8126914149
+
+Press 
+| Date | Publication | Headline | Reporter
+
+1. (31.12.2001 sandhya times, new delhi)
+surya ko ghanton apalak dekh sakte hain
+parihar: reporter
+niraj kumar sharma
+0000401.jpg
+
+2. (14.1.2002 amar ujala,
+new delhi,noida,
+meeruth)
+haan ! koyi hai surya ko ankhen dikhaane waalaa
+0000402.jpg
+
+3. (27.4.2003 amar ulala
+Varanasi, Mirzapur)
+koyi too hai surya ko 
+apalak baarah ghante
+dekhne waalaa
+0000403.jpg
+
+4. (27.4.2003 dainik jagaran varanasi, mirzapur)
+bina palak jhapkaye ghanton surya ko dekhne me mahaarat
+hasil
+0000404.jpg
+
+5. (18.5.2003 sandesh,
+kheda, nadiyad first page full page gujarati
+news portion 1of2)
+tirthraj prayag thii nadiyad padhaarelaa amaranandji -
+surya ne satat 12 kalaak
+sudhi apalak netra joyi
+sake chhe -
+unaanaanii bapore dhag dhagataa surya same mataku pan bhaaryaa binaa kalaako sudhi joyine amaranandji
+shraddhaaluonaa dukhonum nivaaran kare chhe
+0000405.jpg
+
+6. (18.5.2003 sandesh,
+kheda, nadiyad first page full page gujarati news portion 2of2)
+amaranandjino record
+koyi koyiye todyo nathi -
+bhar bapore ghag dhagtaa surya saame
+apalak netra joyine
+amaranandji dukonum
+nivaran kari bhavishya
+kahe chhe
+munjawananoo javaab hakaaraatmak hoya too
+aankho khullii rahe chhe:
+javaab nakaaraatmak hoya too amaranandji nii aankho band thayii jaaya: bhavishya janavaano naviin prayaas
+0000406.jpg
+
+7. (13.7.2003 rajasthan patrika, bharatpur,
+bayana)
+surya ki taraf dekh rogon ka upachaar
+0000407.jpg
+
+8. (29.7.2003 amar ujala jalandhar, kapurthala)
+- apalak surya ko dekh sakte hain amaranand -
+reporter: harnek singh
+jainpuri
+0000408.jpg
+
+9. (30.7.2003 amar ujala,
+jalandhar, kapurthala)
+surya tratak se bhavishya jaanane pahunche log
+0000409.jpg
+
+10.. (2.8.2003 dainik jagaran, jalandhar,
+amritsar)
+surya tratak janhitaarth
+karyakram aaj se
+0000410.jpg
+
+11. (3.8.2003 dainik jagran, amritsar)
+surya ki kirnon se rogiyon ka upachaar:
+amaranand 
+0000411.jpg
+
+12. (3.8.2003 panjab kesari, jalandhar,
+amritsar)
+surya ko ghanton bina palak jhapke dekhte hain saint amaranand ram- amritsar me saint amaranand apni surya
+tantrik vidhi dwara logon ke dukhon kaa nivaaran karte hue
+reporter bhandari
+0000412.jpg
+
+13. (20.9.2003 arun prabha, alwar)
+saint amaranand alwar
+pahunche.
+0000413.jpg
+
+14. (21.9.2003 dainik bhaskar, alwar)
+sabse alag - unhe shauk
+hai suraj se ghanton ankh ladane ka
+reporter sandip dubey
+0000414.jpg
+
+15. (21.9.2003 rajasthan parika, alwar)
+surya ko dekhte bhi palaken nahi jhapkaate
+baba
+0000415.jpg
+
+16. (14.10.2003daily excelsior, jammu)
+interview of the week -
+seeing 'eye to eye' with
+sun
+reporter: dinesh manhotra
+0000416.jpg
+
+17. (15.11.2003 dainik jagran, panipat,
+samalkha)
+12 ghante tak surya se
+ankh milate hain amaranand -
+kuchh alag se
+0000417.jpg
+
+18. (20.11.2003 amar ujala aligarh, chharraa)
+vibhinna dharmon ko
+maananaa bhatke hue
+samaaj ka suuchak
+0000418.jpg
+
+19. (14.12.2003 dainik jagaran, deoria,
+rudrapur)
+shaabar mantra jaal hai
+shriramcharitmanas
+0000419.jpg
+
+20. (18.12.2003 aaj gorakhpur, kushinagar,
+deoria, madanpur)
+shabar mantra hai 
+ramcharitmanas -
+swami amaranand
+0000420.jpg
+
+21. (23.12.2003
+hindustan hindi,
+varanasi)
+surya ki tarangon ko
+nihaarane me nipun hain swami amaranand
+0000421.jpg
+
+22. (24.12.2003 amar ujala, varanasi)
+surya darshan vidhi se bhavishya bataayaa
+0000422.jpg
+
+23. (25.12.2003 amar ujala, bhadohi)
+surya ko ghanton dekh bhavishya bataa rahe hain maharaj
+0000423.jpg
+
+24. (29.12.2003 hindustan times allahabad live)
+yogi to demonstrate prowess
+0000424.jpg
+
+25. (28.4.2004, vir arjun,
+new delhi)
+delhi se kangress ke makan, taayitalar hii jiit paayenge - surya ko dekhakar bhuut, bhavishya, vartamaan
+bataane wale amaranand ki sanasaniikhej bhavishyavaani -
+reporter divakar vikram
+singh/ sanjay raay
+0000425.jpg
+
+26. (15.5.2004, vir arjun,
+new delhi)
+swami amaranand ki
+bhavishyavani sach huyi -
+reporter divakar vikram singh
+0000426.jpg
+
+27. (19.5.2004 sandhya vir arjun new delhi)
+surya bhagwan ne ijajat nahi di soniya ko pradhan mantri banane ki - swami amaranand
+reporter vijay sharma
+0000427.jpg
+
+28. (1.6.2004 to 15.6.2004 hindu chetna varsh23 ank19)
+suraj se ghanton ankhen ladaate hain
+swami amaranand
+0000428.jpg
+
+29. (8.10.2004 amar ujala new delhi,
+gaziabad)
+suraj ki chamak beasar
+- suraj se jiit jaatii hain swamiji ki ankhen
+0000429.jpg
+
+30. (17.5.2005 to 27.5.2005 surya  mahayagya, mahavaa,
+dausa, jaipur)
+0000430.jpg
+
+31. (23.5.2005 rajasthan patrika, jaipur, dausa,
+mahavaa)
+bina palak jhapkaaye surya se milaate hain najaren 
+0000431.jpg
+
+32. (26.5.2005 dainik bhaskar, jaipur, dausa,
+mahavaa)
+vah din bhar apalak dekhte hain suraj ko -
+is prakriya se kuchh rogon ke upchar ka daavaa 
+0000432.jpg
+
+33. (26.6.2005 pioneer, new delhi, shakarpur)
+shady enlightenment -
+reporter vivek seal
+0000433.jpg
+
+34. portion 1of3
+(26.6.2005 pioneer, new
+delhi, shakarpur)
+shady enlightenment -
+reporter vivek seal
+0000434.jpg
+
+35. portion 2of3
+(26.6.2005 pioneer, new
+delhi, shakarpur)
+shady enlightenment -
+reporter vivek seal
+0000435.jpg
+
+36. portion3of3
+(26.6.2005 pioneer, new
+delhi,shakarpu)
+shady enlightenment 
+reporter vivek seal
+0000436.jpg
+
+37. (28.6.2005 to 8.7.2005
+surya maha yagya,
+shri radha krishna mandir, C block, pandav nagar,delhi
+0000437.jpg
+
+38. portion 1of2
+ (1.7.2005 to 15.7.2005
+hindu chetna, varsh24,
+ank21, keshav kunj, rss, new delhi se prakashit)
+0000438.jpg
+
+39. portion 2of2 page20
+ (1.7.2005 to 15.7.2005
+hindu chetna, varsh24,
+ank21, page20, keshav kunj, rss, new delhi se prakashit)
+mahan ashcharya ! ajuubaa ! satwik divya
+chakshu !
+0000439.jpg
+
+40. (21.7.2005 jai hind janaab, noida)
+vastu shastra ki duniya 
+me nayaa ajubaa
+gharon me vidyamaan
+vastu khamiyon ko duur
+kar rahe hain log -
+reporter sanjay vats
+0000440.jpg
+
+41. (3.7.2005 organiser english weekly, new delhi full page news)
+variety - looking sun in the eyes -
+reporter pramod kumar
+0000441.jpg
+
+42. (3.7.2005 organiser english weekly, new delhi news portion 1of2)
+variety- looking sun in the eyes 
+reporter pramod kumar
+0000442.jpg
+
+43. (3.7.2005 organiser english weekly,new delhi news portion 2of2)
+variety- looking sun in the eyes
+reporter pramod kumar
+0000443.jpg
+
+44. (2.8.2005 dainik bhaskar, bikaner,
+shriganganagar)
+surya se ankhen milaakar samasyaa hal karne ka daavaa - 
+prachar ka lakshya lekar nikale swami anaranand
+0000444.jpg
+
+45. (3.8.2005 dainik bhaskar, bikaner,
+shriganganagar)
+gita ke 17th adhyaaya se har samasyaa ka samaadhaan sambhav
+0000445.jpg
+
+46. (3.8.2005 sandhya boarder times,
+shriganganagar)
+naa dekhaa,naa sunaa,
+tiisarii ankh - surya se
+pratyaksh baatchiit
+0000.446.jpg
+
+47. (24.1.2006 high court bar association 
+allahabad notice letter)
+vyaktigat samasyayon ka samadhan & kasht nivaran karyakram of
+suryamahayogiji swami
+amaranand ram ram ji
+maharaj
+0000447.jpg
+
+48. (3.2.2006 basant panchami, surya maha
+yagya by himalayan surya mahayogiji swami
+amaranand ram ram ji
+maharaj) at shivir, 
+high cout bar
+association,
+sangam road, magh mela kshetra, allahabad
+0000448.jpg
+
+49. (20.2.2006 to 26.2.2006
+surya maha yagya, saraswati garden, tanki
+wala park, mansarovar
+garden, delhi
+sponsored by good health
+0000449.jpg
+
+50. (20.2.2006 to 26.2.2006
+surya maha yagya, saraswati garden, tanki
+wala park, mansarovar
+garden, delhi
+sponsored by shri lal mahal basmati rice 
+0000450.jpg
+
+51. (1.5.2009amar ujala bareilly
+uday se ast tak apalak 
+surya ko dekhte hain
+ram ram ji maharaj -
+suraj hai inki ankhon me
+0000451.jpg
+
+52. (6.6.2009 dainik jagaran bareilly)
+vishwa me pahli bar kanya gurukul ki shuruaat hogi
+0000452.jpg
+
+53. (10.12.2009 dainik jagaran, agra dehat,
+bateshwar
+suraj se takatakii -
+kanya gurukul kholne
+kaa sapanaa:
+reporter: shiv dutta goswami
+0000453.jpg
+------------------------------
 
 ### 1. उपलब्ध दस्तावेज
 
-GitHub पर उपलब्ध 51 समाचार-कतरनों तथा संबंधित
+GitHub पर उपलब्ध 53 समाचार-कतरनों तथा संबंधित
 दस्तावेजों और पोस्टरों को अध्ययनार्थ प्रस्तुत किया गया है।
 इनमें 2006 के इलाहाबाद हाईकोर्ट बार एसोसिएशन का
 सूचना-पत्र तथा 10 दिसम्बर 2009 का दैनिक जागरण,
