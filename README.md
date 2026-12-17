@@ -118,31 +118,54 @@ GitHub पर उपलब्ध 0000401.jpg से 0000453.jpg तक की �
 Press 
 | Date | Publication | Headline | Reporter
 
-1. (31.12.2001 sandhya times, new delhi)
+1. (5.10.2001 amar ujala,
+new delhi page 14 -
+record banaane kaa abhinav prayaas -
+assam ke dimbeshwar
+baasumtaari new delhi me india gate ke paas
+surya ko dekhte hue, vah pratidin kayi ghante
+surya ko dekhne me bitaate hain -
+photo: agency fance press
+0000501.jpg
+
+2. (21.12.2001 vir arjun, new delhi) -
+yogi amaranamd paramhans me vishisht
+shaktiyon ka uday -
+0000502.jpg
+
+3. (31.12.2001 sandhya times, new delhi)
 surya ko ghanton apalak dekh sakte hain
 parihar: reporter
 niraj kumar sharma
-0000401.jpg
+0000503.jpg
 
-2. (14.1.2002 amar ujala,
+4. (14.1.2002 amar ujala,
 new delhi,noida,
 meeruth)
 haan ! koyi hai surya ko ankhen dikhaane waalaa
-0000402.jpg
+0000504.jpg
 
-3. (27.4.2003 amar ulala
+5. (14.1.2002 amar ujala,
+jhansi) -
+chhah ghante roj surya
+ko apalak niharte hain
+amar singh parihar -
+reporter: sujit kumar
+0000505.jpg
+
+6. (27.4.2003 amar ulala
 Varanasi, Mirzapur)
 koyi too hai surya ko 
 apalak baarah ghante
 dekhne waalaa
-0000403.jpg
+0000506.jpg
 
-4. (27.4.2003 dainik jagaran varanasi, mirzapur)
+7. (27.4.2003 dainik jagaran varanasi, mirzapur)
 bina palak jhapkaye ghanton surya ko dekhne me mahaarat
 hasil
-0000404.jpg
+0000507.jpg
 
-5. (18.5.2003 sandesh,
+8. (18.5.2003 sandesh,
 kheda, nadiyad first page full page gujarati
 news portion 1of2)
 tirthraj prayag thii nadiyad padhaarelaa amaranandji -
@@ -151,9 +174,9 @@ sudhi apalak netra joyi
 sake chhe -
 unaanaanii bapore dhag dhagataa surya same mataku pan bhaaryaa binaa kalaako sudhi joyine amaranandji
 shraddhaaluonaa dukhonum nivaaran kare chhe
-0000405.jpg
+0000508.jpg
 
-6. (18.5.2003 sandesh,
+9. (18.5.2003 sandesh,
 kheda, nadiyad first page full page gujarati news portion 2of2)
 amaranandjino record
 koyi koyiye todyo nathi -
@@ -165,292 +188,303 @@ kahe chhe
 munjawananoo javaab hakaaraatmak hoya too
 aankho khullii rahe chhe:
 javaab nakaaraatmak hoya too amaranandji nii aankho band thayii jaaya: bhavishya janavaano naviin prayaas
-0000406.jpg
+0000509.jpg
 
-7. (13.7.2003 rajasthan patrika, bharatpur,
+10. (13.7.2003 rajasthan patrika, bharatpur,
 bayana)
 surya ki taraf dekh rogon ka upachaar
-0000407.jpg
+0000510.jpg
 
-8. (29.7.2003 amar ujala jalandhar, kapurthala)
+11. (29.7.2003 amar ujala jalandhar, kapurthala)
 - apalak surya ko dekh sakte hain amaranand -
 reporter: harnek singh
 jainpuri
-0000408.jpg
+0000511.jpg
 
-9. (30.7.2003 amar ujala,
+12. (30.7.2003 amar ujala,
 jalandhar, kapurthala)
 surya tratak se bhavishya jaanane pahunche log
-0000409.jpg
+0000512.jpg
 
-10.. (2.8.2003 dainik jagaran, jalandhar,
+13. (2.8.2003 dainik jagaran, jalandhar,
 amritsar)
 surya tratak janhitaarth
 karyakram aaj se
-0000410.jpg
+0000513.jpg
 
-11. (3.8.2003 dainik jagran, amritsar)
+14. (3.8.2003 dainik jagran, amritsar)
 surya ki kirnon se rogiyon ka upachaar:
 amaranand 
-0000411.jpg
+0000514.jpg
 
-12. (3.8.2003 panjab kesari, jalandhar,
+15. (3.8.2003 panjab kesari, jalandhar,
 amritsar)
 surya ko ghanton bina palak jhapke dekhte hain saint amaranand ram- amritsar me saint amaranand apni surya
 tantrik vidhi dwara logon ke dukhon kaa nivaaran karte hue
 reporter bhandari
-0000412.jpg
+0000515.jpg
 
-13. (20.9.2003 arun prabha, alwar)
+16. (4.9.2003 chetna manch
+noida -
+surya dev ke madhyam se dilayenge rogon se
+mukti -
+0000516.jpg
+
+17. (20.9.2003 arun prabha, alwar)
 saint amaranand alwar
 pahunche.
-0000413.jpg
+0000517.jpg
 
-14. (21.9.2003 dainik bhaskar, alwar)
+18. (21.9.2003 dainik bhaskar, alwar)
 sabse alag - unhe shauk
 hai suraj se ghanton ankh ladane ka
 reporter sandip dubey
-0000414.jpg
+0000518.jpg
 
-15. (21.9.2003 rajasthan parika, alwar)
+19. (21.9.2003 rajasthan parika, alwar)
 surya ko dekhte bhi palaken nahi jhapkaate
 baba
-0000415.jpg
+0000519.jpg
 
-16. (14.10.2003daily excelsior, jammu)
+20. (14.10.2003daily excelsior, jammu)
 interview of the week -
 seeing 'eye to eye' with
 sun
 reporter: dinesh manhotra
-0000416.jpg
+0000520.jpg
 
-17. (15.11.2003 dainik jagran, panipat,
+21. (15.11.2003 dainik jagran, panipat,
 samalkha)
 12 ghante tak surya se
 ankh milate hain amaranand -
 kuchh alag se
-0000417.jpg
+0000521.jpg
 
-18. (20.11.2003 amar ujala aligarh, chharraa)
+22. (20.11.2003 amar ujala aligarh, chharraa)
 vibhinna dharmon ko
 maananaa bhatke hue
 samaaj ka suuchak
-0000418.jpg
+0000522.jpg
 
-19. (14.12.2003 dainik jagaran, deoria,
+23. (14.12.2003 dainik jagaran, deoria,
 rudrapur)
 shaabar mantra jaal hai
 shriramcharitmanas
-0000419.jpg
+0000523.jpg
 
-20. (18.12.2003 aaj gorakhpur, kushinagar,
+24. (18.12.2003 aaj gorakhpur, kushinagar,
 deoria, madanpur)
 shabar mantra hai 
 ramcharitmanas -
 swami amaranand
-0000420.jpg
+0000524.jpg
 
-21. (23.12.2003
+25. (23.12.2003
 hindustan hindi,
 varanasi)
 surya ki tarangon ko
 nihaarane me nipun hain swami amaranand
-0000421.jpg
+0000525.jpg
 
-22. (24.12.2003 amar ujala, varanasi)
+26. (24.12.2003 amar ujala, varanasi)
 surya darshan vidhi se bhavishya bataayaa
-0000422.jpg
+0000526.jpg
 
-23. (25.12.2003 amar ujala, bhadohi)
+27. (25.12.2003 amar ujala, bhadohi)
 surya ko ghanton dekh bhavishya bataa rahe hain maharaj
-0000423.jpg
+0000527.jpg
 
-24. (29.12.2003 hindustan times allahabad live)
+28. (29.12.2003 hindustan times allahabad live)
 yogi to demonstrate prowess
-0000424.jpg
+0000528.jpg
 
-25. (28.4.2004, vir arjun,
+29. (28.4.2004, vir arjun,
 new delhi)
 delhi se kangress ke makan, taayitalar hii jiit paayenge - surya ko dekhakar bhuut, bhavishya, vartamaan
 bataane wale amaranand ki sanasaniikhej bhavishyavaani -
 reporter divakar vikram
 singh/ sanjay raay
-0000425.jpg
+0000529.jpg
 
-26. (15.5.2004, vir arjun,
+30. (15.5.2004, vir arjun,
 new delhi)
 swami amaranand ki
 bhavishyavani sach huyi -
 reporter divakar vikram singh
-0000426.jpg
+0000530.jpg
 
-27. (19.5.2004 sandhya vir arjun new delhi)
+31. (19.5.2004 sandhya vir arjun new delhi)
 surya bhagwan ne ijajat nahi di soniya ko pradhan mantri banane ki - swami amaranand
 reporter vijay sharma
-0000427.jpg
+0000531.jpg
 
-28. (1.6.2004 to 15.6.2004 hindu chetna varsh23 ank19)
+32. (1.6.2004 to 15.6.2004 hindu chetna varsh23 ank19)
 suraj se ghanton ankhen ladaate hain
 swami amaranand
-0000428.jpg
+0000532.jpg
 
-29. (8.10.2004 amar ujala new delhi,
+33. (8.10.2004 amar ujala new delhi,
 gaziabad)
 suraj ki chamak beasar
 - suraj se jiit jaatii hain swamiji ki ankhen
-0000429.jpg
+0000533.jpg
 
-30. (17.5.2005 to 27.5.2005 surya  mahayagya, mahavaa,
+34. (23.2.2005 dainik bhaskar gurgano)
+- ghanton apalak surya ko niharte hain swami amaranand -
+gyan prapti ke liye swami ne himalaya isthit pindari me mahamantra jaap kiya hai
+0000534.jpg
+
+35. (17.5.2005 to 27.5.2005 surya  mahayagya, mahavaa,
 dausa, jaipur)
-0000430.jpg
+0000535.jpg
 
-31. (23.5.2005 rajasthan patrika, jaipur, dausa,
+36. (23.5.2005 rajasthan patrika, jaipur, dausa,
 mahavaa)
 bina palak jhapkaaye surya se milaate hain najaren 
-0000431.jpg
+0000536.jpg
 
-32. (26.5.2005 dainik bhaskar, jaipur, dausa,
+37. (26.5.2005 dainik bhaskar, jaipur, dausa,
 mahavaa)
 vah din bhar apalak dekhte hain suraj ko -
 is prakriya se kuchh rogon ke upchar ka daavaa 
-0000432.jpg
+0000537.jpg
 
-33. (26.6.2005 pioneer, new delhi, shakarpur)
+38. (26.6.2005 pioneer, new delhi, shakarpur)
 shady enlightenment -
 reporter vivek seal
-0000433.jpg
+0000538.jpg
 
-34. portion 1of3
+39. portion 1of3
 (26.6.2005 pioneer, new
 delhi, shakarpur)
 shady enlightenment -
 reporter vivek seal
-0000434.jpg
+0000539.jpg
 
-35. portion 2of3
+40. portion 2of3
 (26.6.2005 pioneer, new
 delhi, shakarpur)
 shady enlightenment -
 reporter vivek seal
-0000435.jpg
+0000540.jpg
 
-36. portion3of3
+41. portion3of3
 (26.6.2005 pioneer, new
 delhi,shakarpu)
 shady enlightenment 
 reporter vivek seal
-0000436.jpg
+0000541.jpg
 
-37. (28.6.2005 to 8.7.2005
+42. (28.6.2005 to 8.7.2005
 surya maha yagya,
 shri radha krishna mandir, C block, pandav nagar,delhi
-0000437.jpg
+0000542.jpg
 
-38. portion 1of2
+43. portion 1of2
  (1.7.2005 to 15.7.2005
 hindu chetna, varsh24,
 ank21, keshav kunj, rss, new delhi se prakashit)
-0000438.jpg
+0000543.jpg
 
-39. portion 2of2 page20
+44. portion 2of2 page20
  (1.7.2005 to 15.7.2005
 hindu chetna, varsh24,
 ank21, page20, keshav kunj, rss, new delhi se prakashit)
 mahan ashcharya ! ajuubaa ! satwik divya
 chakshu !
-0000439.jpg
+0000544.jpg
 
-40. (21.7.2005 jai hind janaab, noida)
+45. (21.7.2005 jai hind janaab, noida)
 vastu shastra ki duniya 
 me nayaa ajubaa
 gharon me vidyamaan
 vastu khamiyon ko duur
 kar rahe hain log -
 reporter sanjay vats
-0000440.jpg
+0000545.jpg
 
-41. (3.7.2005 organiser english weekly, new delhi full page news)
+46. (3.7.2005 organiser english weekly, new delhi full page news)
 variety - looking sun in the eyes -
 reporter pramod kumar
-0000441.jpg
+0000546.jpg
 
-42. (3.7.2005 organiser english weekly, new delhi news portion 1of2)
+47. (3.7.2005 organiser english weekly, new delhi news portion 1of2)
 variety- looking sun in the eyes 
 reporter pramod kumar
-0000442.jpg
+0000547.jpg
 
-43. (3.7.2005 organiser english weekly,new delhi news portion 2of2)
+48. (3.7.2005 organiser english weekly,new delhi news portion 2of2)
 variety- looking sun in the eyes
 reporter pramod kumar
-0000443.jpg
+0000548.jpg
 
-44. (2.8.2005 dainik bhaskar, bikaner,
+49. (2.8.2005 dainik bhaskar, bikaner,
 shriganganagar)
 surya se ankhen milaakar samasyaa hal karne ka daavaa - 
 prachar ka lakshya lekar nikale swami anaranand
-0000444.jpg
+0000549.jpg
 
-45. (3.8.2005 dainik bhaskar, bikaner,
+50. (3.8.2005 dainik bhaskar, bikaner,
 shriganganagar)
 gita ke 17th adhyaaya se har samasyaa ka samaadhaan sambhav
-0000445.jpg
+0000550.jpg
 
-46. (3.8.2005 sandhya boarder times,
+51. (3.8.2005 sandhya boarder times,
 shriganganagar)
 naa dekhaa,naa sunaa,
 tiisarii ankh - surya se
 pratyaksh baatchiit
-0000.446.jpg
+0000551.jpg
 
-47. (24.1.2006 high court bar association 
+52. (24.1.2006 high court bar association 
 allahabad notice letter)
 vyaktigat samasyayon ka samadhan & kasht nivaran karyakram of
 suryamahayogiji swami
 amaranand ram ram ji
 maharaj
-0000447.jpg
+0000552.jpg
 
-48. (3.2.2006 basant panchami, surya maha
+53. (3.2.2006 basant panchami, surya maha
 yagya by himalayan surya mahayogiji swami
 amaranand ram ram ji
 maharaj) at shivir, 
 high cout bar
 association,
 sangam road, magh mela kshetra, allahabad
-0000448.jpg
+0000553.jpg
 
-49. (20.2.2006 to 26.2.2006
+54. (20.2.2006 to 26.2.2006
 surya maha yagya, saraswati garden, tanki
 wala park, mansarovar
 garden, delhi
 sponsored by good health
-0000449.jpg
+0000554.jpg
 
-50. (20.2.2006 to 26.2.2006
+55. (20.2.2006 to 26.2.2006
 surya maha yagya, saraswati garden, tanki
 wala park, mansarovar
 garden, delhi
 sponsored by shri lal mahal basmati rice 
-0000450.jpg
+0000555.jpg
 
-51. (1.5.2009amar ujala bareilly
+56. (1.5.2009amar ujala bareilly
 uday se ast tak apalak 
 surya ko dekhte hain
 ram ram ji maharaj -
 suraj hai inki ankhon me
-0000451.jpg
+0000556.jpg
 
-52. (6.6.2009 dainik jagaran bareilly)
+57. (6.6.2009 dainik jagaran bareilly)
 vishwa me pahli bar kanya gurukul ki shuruaat hogi
-0000452.jpg
+0000557.jpg
 
-53. (10.12.2009 dainik jagaran, agra dehat,
+58. (10.12.2009 dainik jagaran, agra dehat,
 bateshwar
 suraj se takatakii -
 kanya gurukul kholne
 kaa sapanaa:
 reporter: shiv dutta goswami
-0000453.jpg
+0000558.jpg
 ------------------------------
 
 ### 1. उपलब्ध दस्तावेज
